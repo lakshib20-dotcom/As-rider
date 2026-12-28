@@ -1,0 +1,14 @@
+{
+  "background_color": "#1507f8",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "as-rider",
+  "orientation": "landscape",
+  "scope": "/",
+  "short_name": "as-rider",
+  "start_url": "/",
+  "theme_color": "#ff0000",
+  "id": "/?source=pwa",
+  "description": "High-speed multiplayer bike racing game",
+  "lang": "en"
+}
