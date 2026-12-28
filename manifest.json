@@ -1,18 +1,14 @@
 {
-  "name": "As Rider",
-  "short_name": "As Rider",
-  "description": "High-speed multiplayer bike racing game with ZX-10R, KTM Duke, and Ninja H2R.",
-  "start_url": "/",
+  "background_color": "#1507f8",
+  "dir": "ltr",
   "display": "fullscreen",
+  "name": "as-rider",
   "orientation": "landscape",
-  "background_color": "#000000",
-  "theme_color": "#000000",
-  "icons": [
-    {
-      "src": "https://cdn-icons-png.flaticon.com/512/3198/3198336.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+  "scope": "/",
+  "short_name": "as-rider",
+  "start_url": "/",
+  "theme_color": "#ff0000",
+  "id": "/?source=pwa",
+  "description": "High-speed multiplayer bike racing game",
+  "lang": "en"
 }
